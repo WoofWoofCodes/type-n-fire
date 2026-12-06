@@ -1,0 +1,35 @@
+{
+    "name": "Type N Fire",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "arcade-text": "github:microsoft/arcade-text#v1.3.0",
+        "KeyboardInput": "github:robo-technical-group/pxt-keyboard#v2.0.1",
+        "Timers": "github:microsoft/arcade-timers#v1.1.0"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "stable4.1",
+        "tag": "v4.1.32",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/d33d588c5969b2d378dfbd071a603c3f067e2b13",
+        "target": "4.1.33",
+        "pxt": "13.1.29",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
