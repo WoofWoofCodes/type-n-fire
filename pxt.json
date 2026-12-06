@@ -1,5 +1,6 @@
 {
     "name": "Type N Fire",
+    "version": "1.0.0",
     "description": "",
     "dependencies": {
         "device": "*",
