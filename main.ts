@@ -4,9 +4,6 @@ namespace SpriteKind {
 function scorecard () {
     printString(3, 3, 2, "SCORECARD", false)
     printString(3, 4, 2, "SCORE " + info.score(), false)
-    if (A > HS) {
-        HS = A
-    }
     printString(3, 5, 2, "HIGH " + HS, false)
     printString(3, 6, 2, "SHOTS " + KP, false)
     printString(3, 7, 2, "HITS " + KC, false)
@@ -148,10 +145,10 @@ let newString = ""
 let charIndex = 0
 let KN = 0
 let index = 0
+let A = 0
 let KC = 0
 let KP = 0
 let HS = 0
-let A = 0
 let gameboardSprites: TextSprite[] = []
 let substrings: string[] = []
 let moveFactor = 0
@@ -209,9 +206,6 @@ game.onUpdate(function () {
             clearHitChar()
             KC += 1
             KN += 1
-            if (KN >= 81) {
-                endRound()
-            }
         } else {
             music.play(music.melodyPlayable(music.knock), music.PlaybackMode.InBackground)
         }
@@ -225,6 +219,12 @@ game.onUpdate(function () {
             A = 0
         }
         info.setScore(A)
+        if (A > info.highScore()) {
+            HS = A
+        }
+        if (KN >= 81) {
+            endRound()
+        }
+        updateDebugSprite()
     }
-    updateDebugSprite()
 })
